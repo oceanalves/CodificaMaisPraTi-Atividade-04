@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ocean Alves - Ciência da Computação</title>
+
+    <!-- Favicon -->
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+
+    <!-- Google Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Fundo de Partículas -->
+    <div id="particles-js"></div>
+
+    <header>
+      <img src="img/eu.png" alt="Foto de Ocean Alves" class="foto-perfil" />
+      <h1>Ocean Alves</h1>
+      <p>Tecnologia e Educação em Tecnologia.</p>
+    </header>
+
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+
+    <main>
+      <section id="sobre">
+        <h2>Sobre</h2>
+        <p>
+          Entusiasta por conectar tecnologia e educação, e no poder da
+          tecnologia para transformar vidas. Com uma base sólida pela longa
+          experiência profissional, minha trajetória abrange desde a docência em
+          programação até o ensino de robótica e análise de dados. Sou graduado
+          em Ciência da Computação e pós-graduado em: Docência do Ensino
+          Superior, Ciência de Dados, Algoritmo Estruturados, Arquitetura de
+          Sistemas, Redes Estruturadas de Computadores e Segurança da
+          Informação. Comecei como professor de programação e banco de dados no
+          Senac, sendo convidado a ser instrutor ao concluir os cursos nesta
+          instituição educacional, por conta do desempenho obtido. Concomitante
+          à docência, também segui na área técnica, com programação e analista
+          de suporte/sistemas. Nos últimos anos atuei como Professor do ensino
+          fundamental e médio nas disciplinas de Excel, Robótica, Python,
+          Análise de dados com Pandas e suas Bibliotecas e nos preparatórios
+          para concursos com foco nas carreiras militares obtendo excelentes
+          resultados com as aprovações.
+        </p>
+      </section>
+
+      <section id="habilidades">
+        <h2>Habilidades</h2>
+        <ul>
+          <li>HTML5, CSS3</li>
+          <li>JavaScript</li>
+          <li>Python</li>
+          <li>SQL</li>
+          <li>Git e GitHub</li>
+          <li>Docker</li>
+          <li>Data Science</li>
+        </ul>
+      </section>
+
+      <section id="projetos">
+        <h2>Projetos</h2>
+
+        <article>
+          <h3>- Desafio-backend-java-itau</h3>
+          <p>Projeto desenvolvido desafio-backend-java-itau.</p>
+        </article>
+
+        <article>
+          <h3>- Suzano-PythonDeveloper</h3>
+          <p>Copiloto no Microsoft Copilot Studio.</p>
+        </article>
+
+        <article>
+          <h3>- Microsoft AI for Tech - Azure Databricks</h3>
+          <p>
+            O Azure oferece uma ampla gama de mais de 200 produtos e serviços em
+            nuvem. Entre os principais, destacam-se soluções de computação, como
+            máquinas virtuais e funções; serviços de armazenamento, bancos de
+            dados e até serviços de inteligência artificial.
+          </p>
+        </article>
+
+        <article>
+          <h3>- Intensivo SQL no Databricks</h3>
+          <p>Funções avançadas de SQL com exemplos práticos.</p>
+        </article>
+      </section>
+
+      <section id="contato">
+        <h2>Contato</h2>
+        <ul>
+          <p>occeans@gmail.com</p>
+          <!-- <li><a href="https://wa.me/5586999293820">WhatsApp</a></li> -->
+        </ul>
+      </section>
+    </main>
+
+    <aside>
+      <h2>Redes Sociais</h2>
+      <ul>
+        <li><a href="https://www.linkedin.com/in/oceanalves/">LinkedIn</a></li>
+        <li><a href="https://github.com/oceanalves">GitHub</a></li>
+      </ul>
+    </aside>
+
+    <footer>
+      <p>&copy; 2025 - Todos os direitos reservados.</p>
+    </footer>
+
+    <!-- Particles.js -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+    <script>
+      particlesJS("particles-js", {
+        particles: {
+          number: { value: 80 },
+          color: { value: "#ffd900" },
+          shape: { type: "circle" },
+          opacity: { value: 0.5 },
+          size: { value: 3 },
+          line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#ffd900",
+            opacity: 0.4,
+            width: 1,
+          },
+          move: {
+            enable: true,
+            speed: 2,
+          },
+        },
+        interactivity: {
+          events: {
+            onhover: { enable: true, mode: "repulse" },
+          },
+        },
+      });
+    </script>
+  </body>
+</html>
